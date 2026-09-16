@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd /home/guia/vitor && python3 -m http\\.server 4173$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
