@@ -25,6 +25,7 @@ Páginas:
 | Arquivo | Página |
 |---|---|
 | `index.html` | Home (Sobre, Portfólio, Contato) |
+| `404.html` | Página de erro 404 |
 | `teste-urna/index.html` | Teste da Urna (edições 2025/2026) |
 | `teste-urna-2023/index.html` | Teste da Urna 2023 |
 
